@@ -9,7 +9,7 @@
   "total_chunks": 3,
   "chunks": [
     {
-      "text": "HDFC Focused Fund Direct Growth\n\n Holdings (32)\n\n Understand terms\n\n Understand terms\n\n Return calculator\n\n Minimum investments\n\n Returns and rankings\n\n Compare similar funds\n\n Fund management\n\n AGAmit GanatraFeb 2026- PresentView details\n\n BKBhagyesh KagalkarAug 2026- PresentView details\n\n GAGopal AgrawalSep 2026- PresentView details\n\n AboutHDFC Focused Fund Direct Growth\n\n AboutHDFC Focused Fund Direct Growth\n\n Fund house\n\n Fund house\n\n Stamp duty on investment:0 005% (from July 1st, 2020)\n\n Tax implication\n\n Investment Objective\n\n Annualised returns\n\n Absolute returns\n\n Expense ratio\n\n Tax\n\n Stamp duty\n\n1 year  ₹60,000  ₹66,193   10 32%\n\n3 years  ₹1,80,000  ₹2,13,195   18 44%\n\n5 years  ₹3,00,000  ₹4,56,401   52 13%\n\n10 years  ₹6,00,000  ₹15,32,363   155",
+      "text": "HDFC Focused Fund Direct Growth\n\n Holdings (32)\n\n Understand terms\n\n Understand terms\n\n Return calculator\n\n Minimum investments\n\n Returns and rankings\n\n Compare similar funds\n\n Fund management\n\n AGAmit GanatraFeb 2026- PresentView details\n\n BKBhagyesh KagalkarAug 2026- PresentView details\n\n GAGopal AgrawalSep 2026- PresentView details\n\n AboutHDFC Focused Fund Direct Growth\n\n AboutHDFC Focused Fund Direct Growth\n\n Fund house\n\n Fund house\n\n Stamp duty on investment:0 005% (from July 1st, 2020)\n\n Tax implication\n\n Investment Objective\n\n Annualised returns\n\n Absolute returns\n\n Expense ratio\n\n Tax\n\n Stamp duty\n\n1 year  ₹60,000  ₹65,725   9 54%\n\n3 years  ₹1,80,000  ₹2,11,700   17 61%\n\n5 years  ₹3,00,000  ₹4,53,050   51 02%\n\n10 years  ₹6,00,000  ₹15,20,991   153",
       "metadata": {
         "scheme_name": "Hdfc Focused Fund Direct Growth",
         "source_file": "/home/runner/work/m2-mutualFunds-RAGchatbot/m2-mutualFunds-RAGchatbot/phase_2/scraped-data/raw_html/hdfc_focused_fund_direct_growth.html",
@@ -23,9 +23,9 @@
         "subchunk_id": 0,
         "chunk_index": 0,
         "total_chunks": 3,
-        "chunk_length": 766,
+        "chunk_length": 765,
         "word_count": 97,
-        "created_at": "2026-12-10T20:00:54.651724",
+        "created_at": "2026-12-11T21:13:43.106126",
         "source_url": "/home/runner/work/m2-mutualFunds-RAGchatbot/m2-mutualFunds-RAGchatbot/phase_2/scraped-data/raw_html/hdfc_focused_fund_direct_growth.html",
         "document_type": "json",
         "source_domain": "",
@@ -41,10 +41,10 @@
         }
       },
       "start_position": 0,
-      "end_position": 766
+      "end_position": 765
     },
     {
-      "text": "44%\n\n5 years  ₹3,00,000  ₹4,56,401   52 13%\n\n10 years  ₹6,00,000  ₹15,32,363   155 39%\n\nName  Sector  Instruments  Assets\n\nICICI Bank Ltd  Financial  Equity  10 10%\n\nHDFC Bank Ltd  Financial  Equity  9 48%\n\nRepo  Unspecified  Repo  8 72%\n\nKotak Mahindra Bank Ltd  Financial  Equity  7 53%\n\nZomato Ltd  Technology  Equity  5 44%\n\nAxis Bank Ltd  Financial  Equity  4 63%\n\nState Bank of India  Financial  Equity  4 10%\n\nInterglobe Aviation Ltd  Industrials  Equity  4 07%\n\nSun Pharmaceutical Industries Ltd  Healthcare  Equity  3 95%\n\nAster DM Healthcare Ltd  Healthcare  Equity  3 49%\n\nBharti Airtel Ltd  Technology  Equity  3 49%\n\nMaruti Suzuki India Ltd  Consumer Discretionary  Equity  3 46%\n\nEicher Motors Ltd  Consumer Discretionary  Equity  3 19%\n\nBosch Ltd  Consumer Discretionary  Equity  2",
+      "text": "61%\n\n5 years  ₹3,00,000  ₹4,53,050   51 02%\n\n10 years  ₹6,00,000  ₹15,20,991   153 50%\n\nName  Sector  Instruments  Assets\n\nICICI Bank Ltd  Financial  Equity  10 10%\n\nHDFC Bank Ltd  Financial  Equity  9 48%\n\nRepo  Unspecified  Repo  8 72%\n\nKotak Mahindra Bank Ltd  Financial  Equity  7 53%\n\nZomato Ltd  Technology  Equity  5 44%\n\nAxis Bank Ltd  Financial  Equity  4 63%\n\nState Bank of India  Financial  Equity  4 10%\n\nInterglobe Aviation Ltd  Industrials  Equity  4 07%\n\nSun Pharmaceutical Industries Ltd  Healthcare  Equity  3 95%\n\nAster DM Healthcare Ltd  Healthcare  Equity  3 49%\n\nBharti Airtel Ltd  Technology  Equity  3 49%\n\nMaruti Suzuki India Ltd  Consumer Discretionary  Equity  3 46%\n\nEicher Motors Ltd  Consumer Discretionary  Equity  3 19%\n\nBosch Ltd  Consumer Discretionary  Equity  2",
       "metadata": {
         "scheme_name": "Hdfc Focused Fund Direct Growth",
         "source_file": "/home/runner/work/m2-mutualFunds-RAGchatbot/m2-mutualFunds-RAGchatbot/phase_2/scraped-data/raw_html/hdfc_focused_fund_direct_growth.html",
@@ -60,7 +60,7 @@
         "total_chunks": 3,
         "chunk_length": 796,
         "word_count": 118,
-        "created_at": "2026-12-10T20:00:54.651773",
+        "created_at": "2026-12-11T21:13:43.106178",
         "source_url": "/home/runner/work/m2-mutualFunds-RAGchatbot/m2-mutualFunds-RAGchatbot/phase_2/scraped-data/raw_html/hdfc_focused_fund_direct_growth.html",
         "document_type": "json",
         "source_domain": "",
@@ -75,8 +75,8 @@
           "quality_score": 0.8
         }
       },
-      "start_position": 766,
-      "end_position": 1562
+      "start_position": 765,
+      "end_position": 1561
     },
     {
       "text": "19%\n\nBosch Ltd  Consumer Discretionary  Equity  2 48%\n\nKarur Vysya Bank Ltd  Financial  Equity  2 25%\n\nHavells India Ltd  Consumer Discretionary  Equity  2 23%\n\nFSN E-Commerce Ventures Ltd  Consumer Discretionary  Equity  2 22%\n\nCG Power  Industrial Solutions Ltd  Industrials  Equity  1 83%\n\nJSW Infrastructure Ltd  Industrials  Equity  1 70%\n\nSBI Life Insurance Company Ltd  Financial  Equity  1 68%\n\nHyundai Motor India Ltd Consumer Discretionary  Equity  1 67%\n\nPB Fintech Ltd  Financial  Equity  1 60%\n\nNexus Select Trust  Industrials  Real Estate Investment Trusts  1 58%\n\nChalet Hotels Ltd  Consumer Discretionary  Equity  1 57%\n\nMetropolis Healthcare Ltd  Healthcare  Equity  1 33%\n\nTata Steel Ltd  Materials  Equity  1 22%\n\nAmber Enterprises India Ltd  Consumer Discretionary  Equity  1",
@@ -95,7 +95,7 @@
         "total_chunks": 3,
         "chunk_length": 795,
         "word_count": 114,
-        "created_at": "2026-12-10T20:00:54.651795",
+        "created_at": "2026-12-11T21:13:43.106209",
         "source_url": "/home/runner/work/m2-mutualFunds-RAGchatbot/m2-mutualFunds-RAGchatbot/phase_2/scraped-data/raw_html/hdfc_focused_fund_direct_growth.html",
         "document_type": "json",
         "source_domain": "",
@@ -110,8 +110,8 @@
           "quality_score": 0.8
         }
       },
-      "start_position": 1562,
-      "end_position": 2357
+      "start_position": 1561,
+      "end_position": 2356
     }
   ],
   "validation_summary": {
