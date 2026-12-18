@@ -11,9 +11,9 @@
     "og:site_name": "Groww"
   },
   "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-  "scraped_at": "2026-12-17T11:11:28.942341",
+  "scraped_at": "2026-12-18T10:44:40.198430",
   "status_code": 200,
-  "response_time": 0.254016,
+  "response_time": 0.046298,
   "text_length": 20718,
-  "from_cache": false
+  "from_cache": true
 }
