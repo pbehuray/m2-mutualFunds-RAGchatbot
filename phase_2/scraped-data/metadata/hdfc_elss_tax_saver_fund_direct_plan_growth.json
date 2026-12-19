@@ -11,9 +11,9 @@
     "og:site_name": "Groww"
   },
   "url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
-  "scraped_at": "2026-12-18T10:44:41.516372",
+  "scraped_at": "2026-12-19T10:15:52.397803",
   "status_code": 200,
-  "response_time": 0.44822,
-  "text_length": 17891,
-  "from_cache": true
+  "response_time": 0.310585,
+  "text_length": 17890,
+  "from_cache": false
 }
