@@ -11,9 +11,9 @@
     "og:site_name": "Groww"
   },
   "url": "https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth",
-  "scraped_at": "2026-12-22T11:58:09.497164",
+  "scraped_at": "2026-12-23T11:45:47.954337",
   "status_code": 200,
-  "response_time": 0.291208,
-  "text_length": 18556,
-  "from_cache": true
+  "response_time": 0.037153,
+  "text_length": 18075,
+  "from_cache": false
 }
