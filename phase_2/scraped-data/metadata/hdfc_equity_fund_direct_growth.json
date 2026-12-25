@@ -11,9 +11,9 @@
     "og:site_name": "Groww"
   },
   "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
-  "scraped_at": "2026-12-24T11:50:38.303743",
+  "scraped_at": "2026-12-25T11:44:22.403724",
   "status_code": 200,
-  "response_time": 0.33557,
+  "response_time": 0.33096,
   "text_length": 21040,
-  "from_cache": false
+  "from_cache": true
 }
