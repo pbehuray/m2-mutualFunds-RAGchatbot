@@ -1,0 +1,84 @@
+2026-12-28 13:35:21,030 [INFO] ============================================================
+2026-12-28 13:35:21,030 [INFO] STEP 1/4: Web Scraping
+2026-12-28 13:35:21,030 [INFO] ============================================================
+2026-12-28 13:35:21,030 [INFO] --- Starting: Scraper ---
+2026-12-28 13:35:24,565 [INFO] Scraper completed in 3.53s
+2026-12-28 13:35:24,565 [INFO]   Total URLs: 5
+2026-12-28 13:35:24,565 [INFO]   Successful: 5
+2026-12-28 13:35:24,565 [INFO]   Failed: 0
+2026-12-28 13:35:24,565 [INFO]   From Cache: 0
+2026-12-28 13:35:24,565 [INFO]   ==================================================
+2026-12-28 13:35:24,565 [INFO]   ✓ https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+2026-12-28 13:35:24,565 [INFO]     Text length: 20264 characters
+2026-12-28 13:35:24,565 [INFO]   ✓ https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+2026-12-28 13:35:24,565 [INFO]     Text length: 21041 characters
+2026-12-28 13:35:24,565 [INFO]   ✓ https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth
+2026-12-28 13:35:24,565 [INFO]     Text length: 18075 characters
+2026-12-28 13:35:24,566 [INFO]   ✓ https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+2026-12-28 13:35:24,566 [INFO]     Text length: 17145 characters
+2026-12-28 13:35:24,566 [INFO]   ✓ https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+2026-12-28 13:35:24,566 [INFO]     Text length: 18810 characters
+2026-12-28 13:35:24,566 [INFO] ============================================================
+2026-12-28 13:35:24,566 [INFO] STEP 2/4: Content Extraction
+2026-12-28 13:35:24,566 [INFO] ============================================================
+2026-12-28 13:35:24,566 [INFO] --- Starting: Content Extraction ---
+2026-12-28 13:35:25,106 [INFO] Content Extraction completed in 0.54s
+2026-12-28 13:35:25,106 [INFO]     Saved: hdfc_equity_fund_direct_growth.json
+2026-12-28 13:35:25,106 [INFO]     Size: 9954 characters
+2026-12-28 13:35:25,106 [INFO]   Processing: hdfc_large_cap_fund_direct_growth.html
+2026-12-28 13:35:25,107 [INFO]     Saved: hdfc_large_cap_fund_direct_growth.json
+2026-12-28 13:35:25,107 [INFO]     Size: 7753 characters
+2026-12-28 13:35:25,107 [INFO]   
+2026-12-28 13:35:25,107 [INFO]   ============================================================
+2026-12-28 13:35:25,107 [INFO]   Processing Complete
+2026-12-28 13:35:25,107 [INFO]   ============================================================
+2026-12-28 13:35:25,107 [INFO]   Total files processed: 5
+2026-12-28 13:35:25,107 [INFO]   Total original size: 2,433,807 characters
+2026-12-28 13:35:25,107 [INFO]   Total cleaned size: 40,590 characters
+2026-12-28 13:35:25,107 [INFO]   Reduction: 98.3%
+2026-12-28 13:35:25,107 [INFO]   
+2026-12-28 13:35:25,107 [INFO]   Extracted JSON files saved to: /home/runner/work/m2-mutualFunds-RAGchatbot/m2-mutualFunds-RAGchatbot/phase_2/scraped-data/extracted_json
+2026-12-28 13:35:25,107 [INFO] ============================================================
+2026-12-28 13:35:25,107 [INFO] STEP 3/4: Document Chunking
+2026-12-28 13:35:25,107 [INFO] ============================================================
+2026-12-28 13:35:25,107 [INFO] --- Starting: Chunking ---
+2026-12-28 13:35:25,165 [INFO] Chunking completed in 0.06s
+2026-12-28 13:35:25,165 [INFO]     Saved: hdfc_equity_fund_direct_growth_chunked.json
+2026-12-28 13:35:25,165 [INFO]     Chunks: 9
+2026-12-28 13:35:25,166 [INFO]     Valid chunks: 1
+2026-12-28 13:35:25,166 [INFO]     Avg quality: 0.80
+2026-12-28 13:35:25,166 [INFO]   
+2026-12-28 13:35:25,166 [INFO]   ============================================================
+2026-12-28 13:35:25,166 [INFO]   Processing Complete
+2026-12-28 13:35:25,166 [INFO]   ============================================================
+2026-12-28 13:35:25,166 [INFO]   Total files processed: 5
+2026-12-28 13:35:25,166 [INFO]   Total chunks generated: 35
+2026-12-28 13:35:25,166 [INFO]   Valid chunks: 1
+2026-12-28 13:35:25,166 [INFO]   Invalid chunks: 34
+2026-12-28 13:35:25,166 [INFO]   Average quality score: 0.78
+2026-12-28 13:35:25,166 [INFO]   
+2026-12-28 13:35:25,166 [INFO]   Chunked JSON files saved to: /home/runner/work/m2-mutualFunds-RAGchatbot/m2-mutualFunds-RAGchatbot/phase_2/scraped-data/chunked_json
+2026-12-28 13:35:25,166 [INFO] ============================================================
+2026-12-28 13:35:25,166 [INFO] STEP 4/4: Embedding Generation
+2026-12-28 13:35:25,166 [INFO] ============================================================
+2026-12-28 13:35:25,166 [INFO] --- Starting: Embedding ---
+2026-12-28 13:35:28,475 [INFO] Embedding completed in 3.31s
+2026-12-28 13:35:28,475 [INFO]   Processing: hdfc_large_cap_fund_direct_growth_chunked.json
+2026-12-28 13:35:28,475 [INFO]     Chunks processed: 6
+2026-12-28 13:35:28,475 [INFO]     Embedding dim: 384
+2026-12-28 13:35:28,475 [INFO]   Processing: hdfc_focused_fund_direct_growth_chunked.json
+2026-12-28 13:35:28,475 [INFO]     Chunks processed: 5
+2026-12-28 13:35:28,475 [INFO]     Embedding dim: 384
+2026-12-28 13:35:28,475 [INFO]   
+2026-12-28 13:35:28,475 [INFO]   ============================================================
+2026-12-28 13:35:28,475 [INFO]   Processing Complete
+2026-12-28 13:35:28,475 [INFO]   ============================================================
+2026-12-28 13:35:28,475 [INFO]   Files processed: 5
+2026-12-28 13:35:28,475 [INFO]   Total chunks indexed: 35
+2026-12-28 13:35:28,475 [INFO]   Total vectors in DB: 35
+2026-12-28 13:35:28,475 [INFO]   
+2026-12-28 13:35:28,475 [INFO]   Vector database saved to: /home/runner/work/m2-mutualFunds-RAGchatbot/m2-mutualFunds-RAGchatbot/phase_3/vector_db
+2026-12-28 13:35:28,476 [INFO] Report saved to /home/runner/work/m2-mutualFunds-RAGchatbot/m2-mutualFunds-RAGchatbot/logs/scheduler_report.json
+2026-12-28 13:35:28,476 [INFO] ============================================================
+2026-12-28 13:35:28,476 [INFO] ALL STEPS COMPLETE
+2026-12-28 13:35:28,476 [INFO] ============================================================
