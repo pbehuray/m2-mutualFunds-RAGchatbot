@@ -11,9 +11,9 @@
     "og:site_name": "Groww"
   },
   "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-  "scraped_at": "2026-12-29T12:57:38.170939",
+  "scraped_at": "2026-12-30T12:08:17.635724",
   "status_code": 200,
-  "response_time": 0.262725,
-  "text_length": 18810,
-  "from_cache": true
+  "response_time": 0.342245,
+  "text_length": 18807,
+  "from_cache": false
 }
